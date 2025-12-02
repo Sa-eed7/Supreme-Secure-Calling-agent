@@ -1,0 +1,7 @@
+{
+  "name": "Semper Secure",
+  "description": "Professional security services web application featuring a Gemini-powered virtual support agent.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
